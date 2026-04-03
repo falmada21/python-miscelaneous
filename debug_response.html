@@ -1,0 +1,232 @@
+
+
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml">
+<html xmlns="http://www.w3.org/1999/xhtml" xml:lang="en">
+<head id="Head1"><link href="//framework-gb.cdn.gob.mx/assets/styles/main.css" rel="stylesheet" />
+    <script src="//framework-gb.cdn.gob.mx/gobmx.js" type="text/javascript"></script>
+    <link href="//framework-gb.cdn.gob.mx/assets/favicon.ico" rel="shortcut icon" /><title>
+	Consulta de Registros Sanitarios
+</title>
+    <script type="text/javascript" language="JavaScript">
+        $(".EmptyData").parents("table").css("border-width", "0px").prop("border", "0");
+    </script>
+
+    <style type="text/css">
+        .reglonAlterno
+        {
+            background-color: #F8F8F8;
+        }
+        
+        .gridView_basic
+        {
+            border-style:none !important;
+            /*border-collapse: collapse !important;*/
+            max-width: 100%;
+            background-color: transparent;
+            width: 100%;
+            margin-bottom: 20px;
+        }
+
+        .gridView_basic_row td
+        {
+            line-height: 1.42857143;
+            vertical-align: middle;
+            border-top: 1px solid #ddd !important;
+            border-bottom-style:none !important;
+            border-right-style:none !important;
+            border-left-style:none !important;
+            padding-top:5px;
+            padding-bottom:5px;
+        }
+
+        .gridView_basic_header th
+        {
+            vertical-align: bottom;
+            border-top-style:none !important;
+            border-right-style:none !important;
+            border-left-style:none !important;
+            border-bottom: 2px solid #ddd !important;
+            vertical-align: middle;
+            padding-top:5px;
+            padding-bottom:5px;
+        }
+
+        .gridView_basic_footer td
+        {
+            vertical-align: middle;
+            height:120%;
+        }
+
+        .gridView_basic_pager
+        {
+            background-color: White;
+            border-top: 2px solid #ddd !important;
+        }
+
+        .gridView_basic_pager table, .gridView_basic_pager td /* to center the paging links*/
+        {
+            /*margin: 0 auto 0 auto;*/
+            border: 1px solid #ddd !important;
+            padding:1px 0px 1px 0px;
+        }
+
+        .gridView_basic_pager a:hover{
+            background-color:#eeeeee;
+            color:#1a79a7;
+            padding:2px 10px 2px 10px;
+        }
+
+        .gridView_basic_pager a
+        {
+            padding:2px 10px 2px 10px;
+            color:#1a79a7;
+            text-decoration:none;
+        }
+ 
+        .gridView_basic_pager span
+        {
+            background-color:#1a79a7;
+            color:White;
+            padding:2px 10px 2px 10px;
+        }
+        
+    </style>
+</head>
+<body>
+    <form method="post" action="./BusquedaRegistroSanitario.aspx" id="form2">
+<div class="aspNetHidden">
+<input type="hidden" name="__EVENTTARGET" id="__EVENTTARGET" value="" />
+<input type="hidden" name="__EVENTARGUMENT" id="__EVENTARGUMENT" value="" />
+<input type="hidden" name="__LASTFOCUS" id="__LASTFOCUS" value="" />
+<input type="hidden" name="__VIEWSTATE" id="__VIEWSTATE" value="kidAzxroV590x1m457xRgmT4Li3+bo7a8lKsj0EY6PXPkUxVfRXkDT0MqnItNJGx3LcRG9kGQYTKoHvcLHjfNAmZKLXc3yow1MGwGXffEQVBI4RY4nLOG6h2KQjQOo6/L5V7BJlzuJ2uE0SuzjbW/Gdh5YHXKImEv7OuqroVhXm8jgl5h9NykR/kr+0hgXdmx46/A38oPU+NNFTIFEv4kFMNYVQv36CQ2E6/1puidJND/BYw3sU5MRSNCrkNFWsEycJXPxRFK577+PqVZXnFBMdaOku4o7i010pY7Hw9yUhPLdSpuumZ52wV93cd47no9YRr883X3xQ1frLkANY2Fxf9hpoDlc9yHT24J8OQqEg1DGQrIpt0yIhenco57TeqI1iX+5I7ysITWFcmEp8lgI8hyS38IAxAzBgN0ETEpZGMGKKVTIiLYi/ICNscrfRxNCiZSQENompTLJGHY0VAmVY+XJvnrEGRq69UgOX0ohFa2qTaLp2YI0MNozV8M8iOB2nMHo9WpeiXT/DAY7UYxQ==" />
+</div>
+
+<script type="text/javascript">
+//<![CDATA[
+var theForm = document.forms['form2'];
+if (!theForm) {
+    theForm = document.form2;
+}
+function __doPostBack(eventTarget, eventArgument) {
+    if (!theForm.onsubmit || (theForm.onsubmit() != false)) {
+        theForm.__EVENTTARGET.value = eventTarget;
+        theForm.__EVENTARGUMENT.value = eventArgument;
+        theForm.submit();
+    }
+}
+//]]>
+</script>
+
+
+<div class="aspNetHidden">
+
+	<input type="hidden" name="__VIEWSTATEGENERATOR" id="__VIEWSTATEGENERATOR" value="DC8136BB" />
+	<input type="hidden" name="__VIEWSTATEENCRYPTED" id="__VIEWSTATEENCRYPTED" value="" />
+	<input type="hidden" name="__EVENTVALIDATION" id="__EVENTVALIDATION" value="836SClhHSN0Tc6rdMsduooL/yN4cECaSusu2db1tgQu6Z+QT3S4Ejs/a0F22n++0vkyWJrohrEPLqB1kF+MoQJB36L055YraZFNH6aUJabd6pkP/icbJC/BLDJSRJVEKYmwYfs6BQqmlY/hFyEqMnBUXcm5kMZVnaAgBSxK0ncUd7Mi+tjxmkyArhaqbx75iKVFU5Dd2bCfVEJMP1JiLzfC/o2U3sh9B4F02pNMKbL+dL0+b6k5U+kxCB9wmsC1OYBo3gVLHaREmK2B7R1UegqcRAJzyPTQM/ROIecf5G0NHjLcBrAO0IfiEnm/cEUzGo6hYDvL7U76jpfGJ7rubr93w1UFgcaGnfQKYoe1w33p7J7Mr85S4pNT5flL/DKrY" />
+</div>
+    <div class="page">
+        <div class="container">
+            <div class="form-group">
+                
+    <div class="row">
+        <div class="col-md-8">
+            <h3>
+                Consulta de Registros Sanitarios
+            </h3>
+            <hr class="red" />
+        </div>
+    </div>
+    <div class="row">
+        <div class="col-md-8">
+            Escriba la información que busca en el cuadro Buscar y haga clic en Buscar. A continuación,
+            seleccione el registro deseado mediante el uso del botón al lado izquierdo del registro.
+        </div>
+    </div>
+    <div class="row">
+        <div class="col-md-12 form-group">
+            <div id="divContrasenia" class="form-group">
+                <strong>
+                    <label class="control-label">
+                        Seleccione</label>:</strong>
+                <select name="ctl00$MainContent$DDL_Argumento" onchange="javascript:setTimeout(&#39;__doPostBack(\&#39;ctl00$MainContent$DDL_Argumento\&#39;,\&#39;\&#39;)&#39;, 0)" id="MainContent_DDL_Argumento" class="form-control">
+	<option value="0">N&#250;mero Registro</option>
+	<option value="1">Denominaci&#243;n Gen&#233;rica</option>
+	<option selected="selected" value="2">Denominaci&#243;n Distintiva</option>
+	<option value="3">Tipo de Medicamento</option>
+	<option value="4">Indicaci&#243;n Terap&#233;utica</option>
+	<option value="5">Titular del Registro Sanitario</option>
+	<option value="6">Fabricante del Medicamento</option>
+	<option value="7">Principio Activo</option>
+
+</select>
+            </div>
+        </div>
+    </div>
+    <div class="row form-group">
+        <div class="col-md-12">
+            <strong>
+                <label class="control-label">
+                    Búsqueda</label>:</strong>
+       </div>
+        <div class="col-md-11">
+            
+            <input name="ctl00$MainContent$txtSearchValue" type="text" value="microtech" id="MainContent_txtSearchValue" class="form-control" />
+       </div>
+        <div class="col-md-1 text-right">
+            <button onclick="__doPostBack('ctl00$MainContent$ctl00','')" class="btn btn-primary" type="button">
+                <span class="glyphicon glyphicon-search"></span>
+            </button>
+        </div>
+    </div>
+    <br />
+    <div class="row">
+        <div class="col-md-10">
+            <div id="MainContent_divError" class="form-group" style="display:block;">
+                <div class="alert alert-danger alert-dismissible">
+                    <button type="button" class="close" data-dismiss="alert" aria-label="Close">
+                        <span aria-hidden="true">&times;</span></button>
+                    No existen registros o su búsqueda regresó demasiado resultados. Refine su búsqueda
+                </div>
+            </div>
+            <div id="MainContent_divWarning" class="form-group" style="display:none;">
+                <div class="alert alert-danger alert-dismissible">
+                    <button type="button" class="close" data-dismiss="alert" aria-label="Close">
+                        <span aria-hidden="true">&times;</span></button>
+                    <span id="MainContent_lblWarning"></span>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div class="row">
+        <div class="col-md-12">
+            <div id="divResultado" class="form-group">
+                
+            </div>
+        </div>
+    </div>
+    <br />
+    <div class="row">
+        <div class="col-md-12">
+            <div id="divRupaTab1" class="form-group">
+                <table cellspacing="0" cellpadding="0" id="MainContent_registroSanitarioFormView" style="width:100%;border-collapse:collapse;">
+
+</table>
+            </div>
+        </div>
+    </div>
+    <div class="row">
+        <div class="col-md-12 text-right">
+            <div id="divBtnCerrar" class="form-group">
+                <input type="submit" name="ctl00$MainContent$btnRegresarVista" value="Cerrar" onclick="window.close();" id="MainContent_btnRegresarVista" class="btn btn-primary" />
+            </div>
+        </div>
+    </div>
+    
+
+            </div>
+        </div>
+    </div>
+    </form>
+</body>
+</html>
