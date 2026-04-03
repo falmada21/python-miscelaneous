@@ -122,6 +122,6 @@ def print_results(results):
         print(f"\n[{i}] Via [{r['filter']}]: {' | '.join(r['data'])}")
 
 # ── Run ───────────────────────────────────────────────────────────────────────
-keyword = "microtech"
+keyword = "paracetamol"
 results = search_all_filters(keyword)
 print_results(results)
